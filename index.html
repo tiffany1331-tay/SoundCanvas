@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SoundCanvas — Calm Ambient Audio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="canvas-stage">
+    <canvas id="soundCanvas" aria-label="Interactive ambient sound canvas"></canvas>
+
+    <div class="controls" role="region" aria-label="Canvas controls">
+      <button id="startBtn" type="button">Start Audio</button>
+      <button id="muteBtn" type="button" disabled>Mute</button>
+      <label class="scale-picker">
+        <span>Scale</span>
+        <select id="scaleSelect">
+          <option value="dPentatonic" selected>D Major Pentatonic</option>
+          <option value="fLydian">F Lydian</option>
+          <option value="cAmbient">C Warm Fifths</option>
+        </select>
+      </label>
+      <button id="clearBtn" type="button">Clear</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
