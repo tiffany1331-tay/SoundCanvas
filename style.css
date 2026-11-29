@@ -50,8 +50,8 @@ body,
   width: 11px;
   height: 11px;
   border-radius: 50%;
-  background: #94c5b8;
-  box-shadow: 0 0 12px #94c5b8;
+  background: #8ad6c0;
+  box-shadow: 0 0 12px #8ad6c0;
   transition: background-color 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -116,7 +116,7 @@ button:disabled {
 
 .btn-active {
   border-color: rgba(155, 224, 206, 0.85);
-  box-shadow: 0 0 14px rgba(148, 197, 184, 0.25);
+  box-shadow: 0 0 14px rgba(138, 214, 192, 0.28);
 }
 
 .picker {
